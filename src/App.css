@@ -1,0 +1,95 @@
+/* RESET BÁSICO */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTAINER PRINCIPAL */
+.app {
+  max-width: 480px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* TÍTULO */
+.app h1 {
+  text-align: center;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* BOTÕES */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #1976d2;
+}
+
+button.danger {
+  background: #c62828;
+}
+
+button + button {
+  margin-top: 8px;
+}
+
+/* TIMES */
+.time {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f1f8e9;
+  border-radius: 6px;
+}
+
+/* JOGO ATUAL */
+.jogo {
+  border: 2px solid #2e7d32;
+}
+
+.jogo h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  .app {
+    max-width: 700px;
+  }
+}
+
